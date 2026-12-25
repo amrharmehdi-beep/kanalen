@@ -35,6 +35,10 @@ https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa@SD" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="Arabic IPTV",Al Jazeera Documentary (1080p) [Geo-blocked]
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg@SD" tvg-logo="https://i.ibb.co/SD0YYqYW/alkahera-welnas.png" group-title="Arabic IPTV",Al Kahera Wal Nas (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg@SD" tvg-logo="https://i.imgur.com/5GVcS8t.png" group-title="Arabic IPTV",Al Kahera Wal Nas 2 (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 #EXTINF:-1 tvg-id="AlMaarefTV.qa@SD" tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="Arabic IPTV",Al Maaref TV (1080p)
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 #EXTINF:-1 tvg-id="AlMaghribia.ma@SD" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="Arabic IPTV",Al Maghribia (1080p)
@@ -169,6 +173,8 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
 #EXTINF:-1 tvg-id="BTLTV.nl@SD" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="Arabic IPTV",BTL TV (Netherlands) (1080p)
 https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk@France" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Arabic IPTV",Cartoon Network CEE France (720p)
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-id="CBC.eg@SD" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="Arabic IPTV",CBC (Egypt) (1080p)
 http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 #EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Arabic IPTV",CBC Drama (1080p)
@@ -381,6 +387,8 @@ http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMaroc.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png" group-title="Arabic IPTV",Tele Maroc (1080p)
 http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+#EXTINF:-1 tvg-id="TeN.eg@SD" tvg-logo="https://i.imgur.com/gMnn6PD.png" group-title="Arabic IPTV",TeN (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 #EXTINF:-1 tvg-id="ThikrayatTV.sa@SD" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="Arabic IPTV",Thikrayat TV (1080p)
 https://m3u8-byte.alwaysdata.net/live/3.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Arabic IPTV",Watan TV (1080p)
