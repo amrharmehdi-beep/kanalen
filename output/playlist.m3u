@@ -395,3 +395,5 @@ https://m3u8-byte.alwaysdata.net/live/3.m3u8
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="WatarRadio.ae@SD" tvg-logo="https://sbauae.faulio.com/storage/mediagallery/d2/ad/fullhd_48adf2291d08266c05ed1b0c24f326c86b1095b7.png" group-title="Arabic IPTV",Watar Radio (1080p)
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeAlwan.ae@Egypt" tvg-logo="https://i.imgur.com/OLuCox7.png" group-title="Arabic IPTV",Zee Alwan Egypt (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
